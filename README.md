@@ -34,6 +34,10 @@ A remake of *Medal Of Honor PS1* rebuilt in the OpenMOHAA(Medal Of Honor Allied 
 
 [https://github.com/gtsh77/MOHTools](https://github.com/gtsh77/MOHTools)
 
+[MOHAA_PREFAB_PACK_V1.0](https://www.mediafire.com/file/i6yq50npakh6t7v)
+
+[MOHAA_TUTORIALS_PACK_V1.4](https://www.mediafire.com/file/67vvtc9pg16cx4s)
+
 [https://www.moddb.com/games/medal-of-honor-allied-assault/downloads/moa-allied-assault-level-editor](https://www.moddb.com/games/medal-of-honor-allied-assault/downloads/moa-allied-assault-level-editor)
 
 [https://www.moddb.com/games/medal-of-honor-allied-assault/addons](https://www.moddb.com/games/medal-of-honor-allied-assault/addons)
