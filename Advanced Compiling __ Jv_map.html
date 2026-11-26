@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<!-- saved from url=(0080)https://songdrop.fra1.cdn.digitaloceanspaces.com/rtx/map_compile_mohbuilder.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Advanced Compiling :: Jv_map</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 20px;
+            background-color: #e8e8e8;
+            color: #222;
+        }
+
+        h1,
+        h2,
+        h3 {
+            color: #003366;
+        }
+
+        pre {
+            background-color: #eee;
+            border: 1px solid #ccc;
+            padding: 10px;
+            overflow-x: auto;
+        }
+
+        hr {
+            border: none;
+            border-top: 1px solid #ccc;
+            margin: 1.5em 0;
+        }
+
+        ul {
+            margin-top: 0;
+        }
+
+        .note {
+            font-style: italic;
+            color: #555;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Advanced Compiling :: Jv_map</h1>
+    <hr>
+
+    <p>Every map you create with MOHRadiant or any other editor needs to be compiled first before you can play it in
+        game. This tutorial describes two ways of compiling a map, with MBuilder and directly from a command line.
+        There's also some basic info about how the compiler works and the tutorial covers all available options you can
+        choose from when compiling.</p>
+
+    <p>The compiling process consists of three separate stages, known as <strong>bsp</strong>, <strong>vis</strong> and
+        <strong>light</strong>. After the bsp stage your map should be ready to run in the game. The vis and light stage
+        just improve the end result.
+    </p>
+
+    <p>Actually, the bsp stage turns the text based <code>.map</code> file into a binary space partition
+        (<code>.bsp</code>), a file format that can be read by the game. In the bsp phase, the map is also split up into
+        vis leaf nodes, these are saved into a <code>.prt</code> file. This means that a map with a complex architecture
+        of structural brushes will take more time in the <code>.bsp</code> phase than a well-detailed map.</p>
+
+    <p>The vis stage calculates the visibility table, which is saved into a <code>.vis</code> file. With this visibility
+        table, the game is able to determine what triangles are visible from what viewpoint. The faces that can't be
+        seen won't be drawn, so the vis phase should mean a drastic improvement to the overall framerate when playing
+        the map.</p>
+
+    <p>The light stage generates lightmaps for every surface, so you will see different shades on different surfaces.
+        When you want to light with radiosity, you need to run a vis compile first. When your compile is done, you may
+        remove the <code>.prt</code> and <code>.vis</code> files. There's no reason to distribute them along with your
+        map.</p>
+
+    <p>Probably the easiest way to compile a map for an inexperienced mapper (and still an easy way for an experienced
+        mapper of course) is to compile with a front-end tool like MBuilder. This program has a user interface that's
+        very easy to use. Nevertheless, working with MBuilder is explained in the Basic Compiling tutorial. Another way
+        of compiling is compiling directly from a command line, for example a DOS box. Easier is to create a batch file
+        that does the job for you, that's described below as well..</p>
+
+    <hr>
+    <h2>Compiling from the command line</h2>
+    <hr>
+
+    <p>Compiling from a command line is slightly more difficult, but allows more freedom when compiling. To completely
+        compile your map, you need a command for the bsp, vis and light stage. Both the bsp and vis stage are processed
+        by <code>q3map.exe</code>, the light stage is executed by a different program called <code>mohlight.exe</code>.
+        The basic syntax for all three commands is the following:</p>
+
+    <pre>q3map -gamedir "[MohaaDir]" "[MohaaDir]/main/maps/mymap.map"
+q3map -vis -gamedir "[MohaaDir]" "[MohaaDir]/main/maps/mymap"
+mohlight -gamedir "[MohaaDir]" "[MohaaDir]/main/maps/mymap"</pre>
+
+    <p>Where <code>[MohaaDir]</code> should be replaced with the path <code>mohaa.exe</code> is in, for example:</p>
+
+    <pre>q3map -gamedir "E:/Games/Mohaa" "E:/Games/Mohaa/main/maps/mymap.map"</pre>
+
+    <p>You can add any special options before the map's filename. For example:</p>
+
+    <pre>q3map -gamedir "[MohaaDir]" -blocksize 0 "[MohaaDir]/main/maps/mymap.map"</pre>
+
+    <p>Will compile with <code>-blocksize</code> set to 0. See the Compiling Options section for more information about
+        the different compiling options.</p>
+
+    <p>When you don't want to type all these commands over and over again, it's a good idea to make a batch file. Just
+        copy all commands (with full path info) into a text editor and save it as a <code>.bat</code> file. Then double
+        click that <code>.bat</code> file to compile the map.</p>
+
+    <hr>
+    <h2>Compiling Options</h2>
+    <hr>
+
+    <ul>
+        <li>(A) BSP Stage
+            <ul>
+                <li>(i) Common Options</li>
+                <li>(ii) Additional Options</li>
+            </ul>
+        </li>
+        <li>(B) VIS Stage
+            <ul>
+                <li>(i) Common Options</li>
+                <li>(ii) Additional Options</li>
+            </ul>
+        </li>
+        <li>(C) Light Stage
+            <ul>
+                <li>(i) Common Options</li>
+                <li>(ii) Additional Options</li>
+            </ul>
+        </li>
+    </ul>
+
+    <hr>
+    <h3>(A) BSP Stage</h3>
+    <hr>
+
+    <h4>(i) Common Options</h4>
+
+    <ul>
+        <li><code>-gamedir [gamedir]</code>: Make this point to the directory Mohaa.exe is in. You may as well use
+            relative paths (e.g. ../..).</li>
+        <li><code>-blocksize [blocksize]</code>: Sets the size of block portals. These are automatically generated
+            portals and are usually not beneficial for the <code>-vis</code> compile speed nor for the frame rates when
+            playing your map. This setting defaults to 1024 but can be set to 0 to disable blocksize portal splits,
+            which I would strongly recommend.</li>
+        <li><code>-onlyents</code>: only updates the entities in your map without changing the architecture. Very useful
+            when you only changed some entities and don't want to wait a long time for your compile. Doesn't work with
+            lights though.</li>
+        <li><code>-nohint</code>: all hint brushes are ignored, no additional portal splits are created.</li>
+        <li><code>-snapdistance [distance]</code>: This option snaps vertices to the grid that are within [distance]
+            units away from the grid. Defaults to 0.1 units.</li>
+        <li><code>-nostatic</code>: Disables the addition of Static Collision Masks to the scene. These are .map files
+            in the same directory as static tikis in pak0.pk3. These masks consist of different material type clip
+            brushes which tell the game what kind of debris has to be spawned when the player shoots at them. Compiling
+            with the <code>-nostatic</code> option will cause all static models to go non-solid.</li>
+        <li><code>-visiblestatic</code>: Makes the Static Collision Masks use a visible shader. This is useful for when
+            you're creating your own collision masks. When testing your map, you might have to type
+            <code>r_drawstaticmodelpoly 0</code> in the console to see the masks.
+        </li>
+    </ul>
+
+    <h4>(ii) Additional Options</h4>
+
+    <ul>
+        <li><code>-v[erbose]</code>: increase the text output when compiling to get additional information on what's
+            currently happening, but slows down the compile.</li>
+        <li><code>-threads</code>: Sets the number of CPU threads to use. If not specified, all CPUs in the computer are
+            used. I'm not sure if this makes any difference, because I only have one processor.</li>
+        <li><code>-fulldetail</code>: all detail brushes are considered structural. Never use this option, unless you'd
+            want to wait hours for your vis-compile.</li>
+        <li><code>-nodetail</code>: detail brushes are ignored, so you'll get a result that looks like your map in
+            Radiant with the detail filter on.</li>
+        <li><code>-detailterrainborders</code>: force terrain mesh boundaries to be flagged max detail.</li>
+        <li><code>-notjunc</code>: disables automatic t-junction fixing. T-junctions are very small 'sparkles' that you
+            can sometimes see when brushes don't exactly fit. If you run q3map with <code>-notjunc</code>, you have an
+            increased chance of seeing these sparkles.</li>
+        <li><code>-moddir [moddir]</code>: mod subdirectory of gamedir.</li>
+        <li><code>-chopblocklast</code>: do blocksize chops after other chops.</li>
+        <li><code>-nowater</code>: water brushes (top or bottom texture has surfaceparm water) are ignored.</li>
+        <li><code>-nocurves</code>: all curves and patches are ignored, they will not show up in game so to say.</li>
+        <li><code>-nosubdivide</code>: ?</li>
+        <li><code>-nomerge</code>: ?</li>
+        <li><code>-expand</code>: ?</li>
+        <li><code>-tmpout</code>: ?</li>
+        <li><code>-fakemap</code>: ?</li>
+        <li><code>-all</code>: ?</li>
+    </ul>
+
+    <p class="note">Note: If you know what any of the options marked with a '?' do, please drop me a line.</p>
+
+    <hr>
+    <h3>(B) VIS Stage</h3>
+    <hr>
+
+    <h4>(i) Common Options</h4>
+
+    <ul>
+        <li><code>-vis</code>: just don't forget this one, otherwise you're running a BSP process.</li>
+        <li><code>-gamedir [gamedir]</code>: Make this point to the directory Mohaa.exe is in. You may as well use
+            relative paths (e.g. ../..).</li>
+        <li><code>-nomanvis</code>: Disable manual vis, such as vis leaf groups. I must admit I don't know much about
+            manual vis, because I always use automatic vis, but if you have anything to add just tell. (This option is
+            not tested)</li>
+    </ul>
+
+    <h4>(ii) Additional Options</h4>
+
+    <ul>
+        <li><code>-threads</code>: Sets the number of CPU threads to use. If not specified, all CPUs in the computer are
+            used.</li>
+        <li><code>-v[erbose]</code>: increases text output, slows down the compile.</li>
+        <li><code>-fast</code>: all view portals are visible, very fast but may have severe performance impact.</li>
+        <li><code>-moddir [moddir]</code>: mod subdirectory of gamedir.</li>
+    </ul>
+
+    <hr>
+    <h3>(C) LIGHT Stage</h3>
+    <hr>
+
+    <h4>(i) Common Options</h4>
+
+    <ul>
+        <li><code>-gamedir [gamedir]</code>: Point this to the directory Mohaa.exe is in. You may as well use relative
+            paths (e.g. ../..).</li>
+        <li><code>-bounce [num]</code>: Sets the number of radiosity bounces to do. Defaults to 8. Radiosity means that
+            every texture emits light if it's lighted, for example, a red curtain will color the surrounding walls
+            slightly red. This light red will bounce off the wall to other brushes, until the number of bounces is
+            reached.</li>
+        <li><code>-final</code>: Sets all lighting options to full detail except <code>-chop</code>.</li>
+        <li><code>-fast</code>: Loses some lighting quality for a faster compile.</li>
+        <li><code>-staticshadows</code>: Makes static models cast shadows. This can make your map look a lot more
+            realistic, but will add unbelievably to the compile time. With <code>-staticshadows</code>, you can expect
+            your compile to take about 4 times as long.</li>
+    </ul>
+
+    <h4>(ii) Additional Options</h4>
+
+    <ul>
+        <li><code>-moddir [moddir]</code>: mod subdirectory of gamedir.</li>
+        <li><code>-threads</code>: Sets the number of CPU threads to use. If not specified, all CPUs in the computer are
+            used.</li>
+        <li><code>-v[erbose]</code>: Enables verbose message output (you get more info).</li>
+        <li><code>-area [num]</code>: Sets the scale of surface lights. Default is 1.0 Surface lights are all light
+            emitting textures.</li>
+        <li><code>-point [num]</code>: Sets the scale of point lights. Default is 1.0 Entity lights are also known as
+            point lights.</li>
+        <li><code>-notrace</code>: Don't do any occlusion testing at all (no shadows).</li>
+        <li><code>-nosurfshadows</code>: Brush surfaces don't cast shadows.</li>
+        <li><code>-nocurveshadows</code>: Curved surfaces don't cast shadows.</li>
+        <li><code>-nopatchshadows</code>: Terrain patches don't cast shadows.</li>
+        <li><code>-nocurvelight</code>: Don't light curved surfaces.</li>
+        <li><code>-nopatchlight</code>: Don't light terrain patches.</li>
+        <li><code>-nodiffusesun</code>: Don't do the diffuse sunlight calculations. Sun diffuse can be set in the
+            worldspawn.</li>
+        <li><code>-nogrid</code>: Don't calculate the entity lighting grid. The lighting grid is used to adjust the
+            brightness of entities, even when they move around, such as the player's gun getting darker in shadowed
+            areas.</li>
+        <li><code>-radgrid</code>: Calculate radiosity into the Light Grid.</li>
+        <li><code>-vertex</code>: Enable vertex lighting of the map.</li>
+        <li><code>-randomdir [dir]</code>: Sets the amount of random lighting direction. Default is 0.</li>
+        <li><code>-chop</code>: Sets the amount to chop up radiosity patches. Default value is 64.</li>
+        <li><code>-minchop</code>: Sets the smallest size to chop a radiosity patch to. Default value is 64.</li>
+        <li><code>-smoothangle</code>: Sets the maximum angle to smooth across. Default is 45.</li>
+        <li><code>-extra</code>: Does high detail light sampling. Only increases sunlighting quality, so don't use this,
+            but use <code>-final</code> instead.</li>
+        <li><code>-extragrid</code>: Does a full detail calculation of the entity lighting grid.</li>
+        <li><code>-border</code>: Add debugging borders to the lightmaps.</li>
+        <li><code>-raddebug [num]</code>: Different debug options when in range 1-4. Never tried any of these, but they
+            may be useful.</li>
+        <li><code>-radscale [num]</code>: Radiosity scale factor. Default is 0.95, 0 is no radiosity. Don't set it too
+            high, it will cause a 'fun fair' look.</li>
+        <li><code>-attenuate [num]</code>: Sets atmospheric attenuation over distance in percent. Attenuation A means
+            radiosity reduces by A% every 16 units, in addition to the 1 / distance squared falloff. Default is 4. If
+            you have a lot of fog in your map, set this value higher, in a clear atmosphere, set it a bit lower.</li>
+        <li><code>-onlygrid</code>: Only calculates the lighting grid.</li>
+        <li><code>-ambient [RGB]</code>: Sets the RGB ambient light on a 0 - 255 scale. Crashes Mohlight on my system,
+            but you can set it in the worldspawn with 'ambientlight'.</li>
+    </ul>
+
+
+
+</body></html>
