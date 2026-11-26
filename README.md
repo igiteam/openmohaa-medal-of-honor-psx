@@ -16,7 +16,7 @@ A remake of *Medal Of Honor PS1* rebuilt in the OpenMOHAA(Medal Of Honor Allied 
 
 
 ## Reference links
-[Advanced%20Compiling%20__%20Jv_map.html](http://readme.macosxjs.com/?url=https://github.com/igiteam/openmohaa-medal-of-honor-psx/blob/main/Advanced%20Compiling%20__%20Jv_map.html)
+[Advanced%20Compiling%20__%20Jv_map.html](http://html.macosxjs.com/?url=https://github.com/igiteam/openmohaa-medal-of-honor-psx/blob/main/Advanced%20Compiling%20__%20Jv_map.html)
 
 [https://github.com/igiteam/Medal-Of-Honor-PSX-Recomp](https://github.com/igiteam/Medal-Of-Honor-PSX-Recomp)
 
