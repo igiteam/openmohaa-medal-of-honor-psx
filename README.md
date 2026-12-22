@@ -8,10 +8,12 @@ A remake of *Medal of Honor: Frontline*, *Rising Sun*, *European Assault*, and *
 ## Github Tree Api Direct JSON
 [https://api.github.com/repos/igiteam/openmohaa-medal-of-honor-psx/git/trees/main?recursive=1](https://api.github.com/repos/igiteam/openmohaa-medal-of-honor-psx/git/trees/main?recursive=1)
 
-
-## Reference links
+## Base gameplay
 [![OpenMOHAA](https://raw.githubusercontent.com/igiteam/openmohaa-medal-of-honor-psx/main/docs/assets/images/v0.60.0-x86_64/training_3.png)](https://raw.githubusercontent.com/igiteam/openmohaa-medal-of-honor-psx/main/docs/assets/images/v0.60.0-x86_64/training_3.png)
 
+[![Medal of Honour: Allied Assault (OpenMoHAA v0.81.1-beta) on Fedora 42 PowerPC64 LE](https://img.youtube.com/vi/sv2rE15qWaA/maxresdefault.jpg)](https://ytembed.macosxjs.com/?c3YyckUxNXFXYUE)
+
+## Reference links
 [![Custom Map Mohaa](https://img.youtube.com/vi/jpQtYtf5NIU/maxresdefault.jpg)](https://www.youtube.com/playlist?list=PLb8oNKiUbnjG8I30C5crzYKxgkD4kO2NG)
 
 [Advanced%20Compiling%20__%20Jv_map.html](http://html.macosxjs.com/?url=https://github.com/igiteam/openmohaa-medal-of-honor-psx/blob/main/Advanced%20Compiling%20__%20Jv_map.html)
