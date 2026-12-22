@@ -1,6 +1,6 @@
 # openmohaa-medal-of-honor-psx
 ## OpenMoHAA - Medal Of Honor PSX Remake
-A remake of *Medal Of Honor PS1* rebuilt in the OpenMOHAA(Medal Of Honor Allied Assault) decompilation project.
+A remake of *Medal of Honor: Frontline*, *Rising Sun*, *European Assault*, and *Vanguard* rebuilt in the OpenMOHAA (Medal of Honor: Allied Assault) decompilation project.
 
 ## Github Treeview
 [https://treegit.macosxjs.com/?url=igiteam/openmohaa-medal-of-honor-psx](https://treegit.macosxjs.com/?url=igiteam/openmohaa-medal-of-honor-psx)
