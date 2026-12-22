@@ -10,6 +10,8 @@ A remake of *Medal of Honor: Frontline*, *Rising Sun*, *European Assault*, and *
 
 
 ## Reference links
+[![OpenMOHAA](https://raw.githubusercontent.com/igiteam/openmohaa-medal-of-honor-psx/main/docs/assets/images/v0.60.0-x86_64/training_3.png)](https://raw.githubusercontent.com/igiteam/openmohaa-medal-of-honor-psx/main/docs/assets/images/v0.60.0-x86_64/training_3.png)
+
 [![Custom Map Mohaa](https://img.youtube.com/vi/jpQtYtf5NIU/maxresdefault.jpg)](https://www.youtube.com/playlist?list=PLb8oNKiUbnjG8I30C5crzYKxgkD4kO2NG)
 
 [Advanced%20Compiling%20__%20Jv_map.html](http://html.macosxjs.com/?url=https://github.com/igiteam/openmohaa-medal-of-honor-psx/blob/main/Advanced%20Compiling%20__%20Jv_map.html)
