@@ -13,6 +13,14 @@ A remake of *Medal of Honor: Frontline*, *Rising Sun*, *European Assault*, and *
 
 [![Medal of Honour: Allied Assault (OpenMoHAA v0.81.1-beta) on Fedora 42 PowerPC64 LE](https://img.youtube.com/vi/sv2rE15qWaA/maxresdefault.jpg)](https://ytembed.macosxjs.com/?c3YyckUxNXFXYUE)
 
+[![Medal of Honor: European Assault PSX](https://img.youtube.com/vi/znl-eQBMLno/maxresdefault.jpg)](https://ytembed.macosxjs.com/?em5sLWVRQk1Mbm8)
+
+[![Medal of Honor Frontline PSX](https://img.youtube.com/vi/rkXTwwMR0RI/maxresdefault.jpg)](https://ytembed.macosxjs.com/?cmtYVHd3TVIwUkk)
+
+[![Medal of Honor Rising Sun PSX](https://img.youtube.com/vi/F6iXzwVFda8/maxresdefault.jpg)](https://ytembed.macosxjs.com/?RjZpWHp3VkZkYTg)
+
+[![Medal of Honor Vanguard PSX)](https://img.youtube.com/vi/eT9X8umtOI8/maxresdefault.jpg)](https://ytembed.macosxjs.com/?ZVQ5WDh1bXRPSTg)
+
 ## Reference links
 [![Custom Map Mohaa](https://img.youtube.com/vi/jpQtYtf5NIU/maxresdefault.jpg)](https://www.youtube.com/playlist?list=PLb8oNKiUbnjG8I30C5crzYKxgkD4kO2NG)
 
@@ -47,7 +55,6 @@ A remake of *Medal of Honor: Frontline*, *Rising Sun*, *European Assault*, and *
 [https://www.moddb.com/games/medal-of-honor-allied-assault/mods](https://www.moddb.com/games/medal-of-honor-allied-assault/mods)
 
 [https://mohaaaa.co.uk/AAAAMOHAA/content/mohaa-mod-database?page=6](https://mohaaaa.co.uk/AAAAMOHAA/content/mohaa-mod-database?page=6)
-
 
 [https://vimm.net/vault/66479](https://vimm.net/vault/66479)
 
