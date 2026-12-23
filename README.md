@@ -11,15 +11,15 @@ A remake of *Medal of Honor: Frontline*, *Rising Sun*, *European Assault*, and *
 ## Base gameplay
 [![OpenMOHAA](https://raw.githubusercontent.com/igiteam/openmohaa-medal-of-honor-psx/main/docs/assets/images/v0.60.0-x86_64/training_3.png)](https://raw.githubusercontent.com/igiteam/openmohaa-medal-of-honor-psx/main/docs/assets/images/v0.60.0-x86_64/training_3.png)
 
-[![Medal of Honour: Allied Assault (OpenMoHAA v0.81.1-beta) on Fedora 42 PowerPC64 LE](https://img.youtube.com/vi/sv2rE15qWaA/maxresdefault.jpg)](https://ytembed.macosxjs.com/?c3YyckUxNXFXYUE)
+[![Medal of Honour Allied Assault OpenMoHAA v0.81.1-beta on Fedora 42 PowerPC64 LE](https://img.youtube.com/vi/sv2rE15qWaA/maxresdefault.jpg)](https://ytembed.macosxjs.com/?c3YyckUxNXFXYUE)
 
-[![Medal of Honor: European Assault PSX](https://img.youtube.com/vi/znl-eQBMLno/maxresdefault.jpg)](https://ytembed.macosxjs.com/?em5sLWVRQk1Mbm8)
+[![Medal of Honor European Assault PSX](https://img.youtube.com/vi/znl-eQBMLno/maxresdefault.jpg)](https://ytembed.macosxjs.com/?em5sLWVRQk1Mbm8)
 
 [![Medal of Honor Frontline PSX](https://img.youtube.com/vi/rkXTwwMR0RI/maxresdefault.jpg)](https://ytembed.macosxjs.com/?cmtYVHd3TVIwUkk)
 
-[![Medal of Honor Rising Sun PSX](https://img.youtube.com/vi/F6iXzwVFda8/maxresdefault.jpg)](https://ytembed.macosxjs.com/?RjZpWHp3VkZkYTg)
+[![Medal of Honor Rising Sun PSX](https://img.youtube.com/vi/hwMZkzB0hhQ/maxresdefault.jpg)](https://ytembed.macosxjs.com/?aHdNWmt6QjBoaFE)
 
-[![Medal of Honor Vanguard PSX)](https://img.youtube.com/vi/eT9X8umtOI8/maxresdefault.jpg)](https://ytembed.macosxjs.com/?ZVQ5WDh1bXRPSTg)
+[![Medal of Honor Vanguard PSX](https://img.youtube.com/vi/cnLkQ-Q2UUM/maxresdefault.jpg)](https://ytembed.macosxjs.com/?Y25Ma1EtUTJVVU0)
 
 ## Reference links
 [![Custom Map Mohaa](https://img.youtube.com/vi/jpQtYtf5NIU/maxresdefault.jpg)](https://www.youtube.com/playlist?list=PLb8oNKiUbnjG8I30C5crzYKxgkD4kO2NG)
